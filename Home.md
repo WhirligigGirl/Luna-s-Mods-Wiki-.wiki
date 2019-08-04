@@ -7,6 +7,7 @@ These mods are under reasonably active development, and if they're released, wil
 * Whirligig World (Released, Work In Progress)
 * Alternis Kerbol Rekerjiggered (Released, Finished)
 * Seven Worlds of SLIPPIST-1 (Released, Work In Progress)
+* Breathless (Unreleased, Early Work In Progress)
 * Stock Planets Rekerjiggered (Unreleased, Work In Progress)
 * Cline-1 (Unreleased, Work In Progress.)
 
