@@ -13,11 +13,11 @@ These mods are under reasonably active development, and if they're released, wil
 
 # Inactive Mods:
 
-These mods are not being actively developed but are not cancelled entirely.
+These mods are not being actively developed but are not cancelled entirely. They are unlikely to receive support from me, but this may change in the future.
 
-* Alien Space Programs (Currently being maintained by Gordon Fecyk.)
-* Duna Restoration Project (Released)
-* Ultimate Solar System (Unfinished)
+* [Alien Space Programs](https://forum.kerbalspaceprogram.com/index.php?/topic/175079-131-161-kopernicus-alien-space-programs-re-visited-v163-03-feb-2019/) (Currently being maintained by Gordon Fecyk.)
+* [Duna Restoration Project](https://forum.kerbalspaceprogram.com/index.php?/topic/151632-13x-duna-restoration-project-v20/) (Released)
+* [Ultimate Solar System](https://github.com/GregroxMun/Ultimate-Solar-System) (Unfinished)
 * Gregrox/Adstriduum Planet Pack (Unfinished)
 * Alternis Sol (Unfinished, currently broken)
 * Winter Kerbol (Updated annually around christmas time, except I missed 2018)
