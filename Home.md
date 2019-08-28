@@ -8,6 +8,7 @@ These mods are under reasonably active development, and if they're released, wil
 * [Alternis Kerbol Rekerjiggered](https://forum.kerbalspaceprogram.com/index.php?/topic/120246-17-alternis-kerbol-rekerjiggered-v240-april-10th-2019/&pagecomment2164170=2) (Released, Finished)
 * [Seven Worlds of SLIPPIST-1](https://forum.kerbalspaceprogram.com/index.php?/topic/157020-17-seven-worlds-around-slippist-1-v072-update-march-12th-2019/) (Released, Work In Progress)
 * Breathless (Unreleased, Early Work In Progress)
+* [Super Earth Space Programs](https://github.com/GregroxMun/Super-Earth-Space-Programs) (Unreleased, Work In Progress)
 * [Stock Planets Rekerjiggered](https://github.com/GregroxMun/Stock-Planets-Rekerjiggered) (Unreleased, Work In Progress)
 * [Cline-1](https://github.com/GregroxMun/Cline-1) (Released, Work In Progress.)
 
